@@ -114,7 +114,7 @@ a:visited {
 		<div class="custom-header">
 
 		<div class="custom-header-media">
-			<div id="wp-custom-header" class="wp-custom-header"><img src="/wp-content/uploads/2020/09/cropped-IMG_0144.jpg" width="2000" height="1200" alt="" srcset="/wp-content/uploads/2020/09/cropped-IMG_0144.jpg 2000w, /wp-content/uploads/2020/09/cropped-IMG_0144-300x180.png 300w, /wp-content/uploads/2020/09/cropped-IMG_0144-1024x614.png 1024w, /wp-content/uploads/2020/09/cropped-IMG_0144-768x461.png 768w, /wp-content/uploads/2020/09/cropped-IMG_0144-1536x922.jpg 1536w" sizes="(max-width: 767px) 200vw, 100vw" decoding="async" fetchpriority="high" /></div><script>(function(){var p=["/wp-content/uploads/2020/09/cropped-2006_07_04_0096-1.jpg", "/wp-content/uploads/2020/09/cropped-2006_08_03_0885-1.jpg", "/wp-content/uploads/2020/09/cropped-IMG_0068-1.jpg", "/wp-content/uploads/2020/09/cropped-IMG_0144.jpg", "/wp-content/uploads/2020/09/cropped-IMG_1675-1.jpg", "/wp-content/uploads/2020/09/cropped-IMG_4488-2.jpg", "/wp-content/uploads/2020/09/cropped-IMG_4528-1.jpg", "/wp-content/uploads/2020/09/cropped-IMG_4681.jpg", "/wp-content/uploads/2020/09/cropped-Malata_Tuti-200.jpg"];var i=document.querySelector(".wp-custom-header img");if(!i)return;var c=p[Math.floor(Math.random()*p.length)];if(i.getAttribute("src")!==c){i.removeAttribute("srcset");i.removeAttribute("sizes");i.src=c;}})();</script>		</div>
+			<div id="wp-custom-header" class="wp-custom-header"><img src="/images/cropped-IMG_0144.jpg" width="2000" height="1200" alt="" srcset="/images/cropped-IMG_0144.jpg 2000w, /images/cropped-IMG_0144-300x180.png 300w, /images/cropped-IMG_0144-1024x614.png 1024w, /images/cropped-IMG_0144-768x461.png 768w, /images/cropped-IMG_0144-1536x922.jpg 1536w" sizes="(max-width: 767px) 200vw, 100vw" decoding="async" fetchpriority="high" /></div><script>(function(){var p=["/images/cropped-2006_07_04_0096-1.jpg", "/images/cropped-2006_08_03_0885-1.jpg", "/images/cropped-IMG_0068-1.jpg", "/images/cropped-IMG_0144.jpg", "/images/cropped-IMG_1675-1.jpg", "/images/cropped-IMG_4488-2.jpg", "/images/cropped-IMG_4528-1.jpg", "/images/cropped-IMG_4681.jpg", "/images/cropped-Malata_Tuti-200.jpg"];var i=document.querySelector(".wp-custom-header img");if(!i)return;var c=p[Math.floor(Math.random()*p.length)];if(i.getAttribute("src")!==c){i.removeAttribute("srcset");i.removeAttribute("sizes");i.src=c;}})();</script>		</div>
 
 	<div class="site-branding">
 	<div class="wrap">
@@ -157,7 +157,7 @@ a:visited {
 		
 	</header><!-- #masthead -->
 
-	<div class="single-featured-image-header"><img width="2000" height="1200" src="/wp-content/uploads/2020/09/2017-01-12-20_36_16-Mawchu_Llacta_JAS.mxd-ArcMap-2000x1200.jpg" class="attachment-twentyseventeen-featured-image size-twentyseventeen-featured-image wp-post-image" alt="" decoding="async" sizes="100vw" /></div><!-- .single-featured-image-header -->
+	<div class="single-featured-image-header"><img width="2000" height="1200" src="/images/2017-01-12-20_36_16-Mawchu_Llacta_JAS.mxd-ArcMap-2000x1200.jpg" class="attachment-twentyseventeen-featured-image size-twentyseventeen-featured-image wp-post-image" alt="" decoding="async" sizes="100vw" /></div><!-- .single-featured-image-header -->
 	<div class="site-content-contain">
 		<div id="content" class="site-content">
 
@@ -170,7 +170,23 @@ a:visited {
 	<header class="entry-header">
 		<h1 class="entry-title">Research</h1>			</header><!-- .entry-header -->
 	<div class="entry-content">
-		
+
+<h2 class="wp-block-heading">GeoPACHA-AI: Continental-Scale Archaeological Imagery Survey in the Andes</h2>
+
+
+
+<p class="wp-block-paragraph">My ongoing work centers on GeoPACHA-AI (the Geospatial Platform for Andean Culture, History, and Archaeology). GeoPACHA-AI develops and deploys Vision Transformer (ViT) and Vision-Language Models (VLMs) to map archaeological features from high resolution satellite imagery at continental scale. This project addresses the scalar limits of traditional field archaeology, to provide complementary large-scale perspectives on Andean settlement and land-use patterns. Many of the social processes and institutions we most want to understand, such as empires, exchange networks, and long-term changes in land use, happened at scales far larger than field archaeology projects can hope to capture systematically. GeoPACHA began in 2015 as a shared platform for systematic “virtual” survey of high-resolution satellite imagery. Through it, teams of archaeologists from Peru, Bolivia, Chile, and the United States recorded nearly 40,000 archaeological loci. That work helped re-frame regional and inter-regional perspectives and generated key labeled datasets for developing an Andes-specific archaeological feature detection ViT model. In the project’s current phase, we pair regional experts with our newly-developed AI models. It is co-directed by Parker VanValkenburgh (Anthropology, Brown U), Yuankai Huo (Computer Science, Vanderbilt U), and Research Assistant Professor James Zimmer-Dauphinee (Anthropology, Vanderbilt U), and benefits from the collaborative contributions of Xiao Wang (Oak Ridge National Laboratory), and Junlin Guo (Oak Ridge National Laboratory). The team first developed <a href="https://github.com/geopacha/DeepAndes">DeepAndes</a>, a Vision Transformer foundation model trained on thousands of multispectral satellite image patches. We then fine-tuned it with expert-labeled data so it can detect archaeological buildings, corrals, and both active and abandoned agricultural fields. Collaborating archaeologists working in different areas of the Andes then audited the model’s detections and we incorporated that feedback to refine the model. This year the project developed a new ViT foundation model by adapting the DINOv3 self-supervised learning framework, which incorporated about 1M km<sup>2</sup> of 8-band, 50 cm satellite imagery. The resulting DeepAndes+ foundation model enables richer and denser feature embeddings in larger context windows. We are now extending this “expert-in-the-loop” approach across some two million square kilometers, from northern Ecuador to southern Chile, which is roughly the footprint of Tawantinsuyu (the Inka Empire).</p>
+
+
+
+<figure class="wp-block-image size-large"><img loading="lazy" decoding="async" width="1679" height="1155" src="/images/SC_highlands_detection_eg.jpg" alt="Satellite image of the southern Peruvian highlands with a long rectangular survey area extending east to Lake Titicaca, densely covered with red points marking AI-detected archaeological features" srcset="/images/SC_highlands_detection_eg.jpg 1679w, /images/SC_highlands_detection_eg-768x528.jpg 768w" sizes="auto, (max-width: 767px) 89vw, (max-width: 1000px) 54vw, (max-width: 1071px) 543px, 580px" /><figcaption>Archaeological features autonomously detected by DeepAndesArch (red points) across a test area in the south-central Andean highlands of Peru, extending east to Lake Titicaca</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">With support from Schmidt Sciences’ Humanities and AI Virtual Institute, our new project, <em>Scaling Archaeological Vision</em>, uses this infrastructure to map the ground plans of empire. Distinctive imperial buildings are rare across the Andes, probably numbering only in the hundreds to low thousands. Examples include Wari D-shaped ceremonial buildings, Inka trapezoidal plazas, and Spanish colonial chapels and gridded <em>reducciones</em>. Their rarity makes them needles in a haystack, both for human surveyors and for conventional AI models, which need large labeled datasets. Our DeepAndes Workbench pairs archaeologists with an AI agent that can find candidate features from just a handful of examples, something like an image search engine for archaeology. The agent also learns from experts’ plain-language explanations of why a candidate is, or is not, what it appears to be. The result will be the first continuous maps of Wari, Inka, and Spanish imperial installations across western South America. With them we can trace how each empire adapted its architecture to local peoples and places, and how each built on, or broke from, the infrastructure of the one before it. In this sense, the continental view from GeoPACHA-AI complements the archaeological microhistory of a single <em>reducción</em> that I pursue at Mawchu Llacta (below): two ways of looking at the same historical processes. Learn more at <a href="https://geopacha.org/">geopacha.org</a>.</p>
+
+
+
 <h2 class="wp-block-heading">An Archaeological Microhistory of the General Resettlement of Indians in the Viceroyalty of Peru</h2>
 
 
@@ -179,7 +195,7 @@ a:visited {
 
 
 
-<div class="wp-block-image"><figure class="alignleft size-large"><img decoding="async" width="1024" height="424" src="/wp-content/uploads/2020/09/Mawchu_photoscan-1024x424.png" alt="" class="wp-image-123" srcset="/wp-content/uploads/2020/09/Mawchu_photoscan-1024x424.png 1024w, /wp-content/uploads/2020/09/Mawchu_photoscan-300x124.png 300w, /wp-content/uploads/2020/09/Mawchu_photoscan-768x318.png 768w, /wp-content/uploads/2020/09/Mawchu_photoscan-1536x635.png 1536w, /wp-content/uploads/2020/09/Mawchu_photoscan-2048x847.jpg 2048w" sizes="(max-width: 767px) 89vw, (max-width: 1000px) 54vw, (max-width: 1071px) 543px, 580px" /><figcaption>Photogrammetric processing of UAV imagery</figcaption></figure></div>
+<div class="wp-block-image"><figure class="alignleft size-large"><img decoding="async" width="1024" height="424" src="/images/Mawchu_photoscan-1024x424.png" alt="" class="wp-image-123" srcset="/images/Mawchu_photoscan-1024x424.png 1024w, /images/Mawchu_photoscan-300x124.png 300w, /images/Mawchu_photoscan-768x318.png 768w, /images/Mawchu_photoscan-1536x635.png 1536w, /images/Mawchu_photoscan-2048x847.jpg 2048w" sizes="(max-width: 767px) 89vw, (max-width: 1000px) 54vw, (max-width: 1071px) 543px, 580px" /><figcaption>Photogrammetric processing of UAV imagery</figcaption></figure></div>
 
 
 
@@ -196,7 +212,7 @@ a:visited {
 
 
 
-<figure class="wp-block-image size-large"><img loading="lazy" decoding="async" width="960" height="640" src="/wp-content/uploads/2020/09/IMG_4562.png" alt="" class="wp-image-262" srcset="/wp-content/uploads/2020/09/IMG_4562.png 960w, /wp-content/uploads/2020/09/IMG_4562-300x200.png 300w, /wp-content/uploads/2020/09/IMG_4562-768x512.png 768w" sizes="auto, (max-width: 767px) 89vw, (max-width: 1000px) 54vw, (max-width: 1071px) 543px, 580px" /><figcaption>Patio of a probable kuraka household at Mawchu Llacta</figcaption></figure>
+<figure class="wp-block-image size-large"><img loading="lazy" decoding="async" width="960" height="640" src="/images/IMG_4562.png" alt="" class="wp-image-262" srcset="/images/IMG_4562.png 960w, /images/IMG_4562-300x200.png 300w, /images/IMG_4562-768x512.png 768w" sizes="auto, (max-width: 767px) 89vw, (max-width: 1000px) 54vw, (max-width: 1071px) 543px, 580px" /><figcaption>Patio of a probable kuraka household at Mawchu Llacta</figcaption></figure>
 
 
 
@@ -214,7 +230,7 @@ a:visited {
 
 
 
-<figure class="wp-block-image size-large"><img loading="lazy" decoding="async" width="960" height="640" src="/wp-content/uploads/2020/09/PATA_2016_crew.png" alt="" class="wp-image-265" srcset="/wp-content/uploads/2020/09/PATA_2016_crew.png 960w, /wp-content/uploads/2020/09/PATA_2016_crew-300x200.png 300w, /wp-content/uploads/2020/09/PATA_2016_crew-768x512.png 768w" sizes="auto, (max-width: 767px) 89vw, (max-width: 1000px) 54vw, (max-width: 1071px) 543px, 580px" /><figcaption>(Most of) PATA 2016 crew</figcaption></figure>
+<figure class="wp-block-image size-large"><img loading="lazy" decoding="async" width="960" height="640" src="/images/PATA_2016_crew.png" alt="" class="wp-image-265" srcset="/images/PATA_2016_crew.png 960w, /images/PATA_2016_crew-300x200.png 300w, /images/PATA_2016_crew-768x512.png 768w" sizes="auto, (max-width: 767px) 89vw, (max-width: 1000px) 54vw, (max-width: 1071px) 543px, 580px" /><figcaption>(Most of) PATA 2016 crew</figcaption></figure>
 
 
 
@@ -230,7 +246,7 @@ a:visited {
 
 
 
-<div class="wp-block-image"><figure class="aligncenter size-large"><img loading="lazy" decoding="async" width="500" height="330" src="/wp-content/uploads/2020/09/4063_grupo_web.jpg" alt="" class="wp-image-119" srcset="/wp-content/uploads/2020/09/4063_grupo_web.jpg 500w, /wp-content/uploads/2020/09/4063_grupo_web-300x198.jpg 300w" sizes="auto, (max-width: 500px) 100vw, 500px" /><figcaption>The 2008 Crew</figcaption></figure></div>
+<div class="wp-block-image"><figure class="aligncenter size-large"><img loading="lazy" decoding="async" width="500" height="330" src="/images/4063_grupo_web.jpg" alt="" class="wp-image-119" srcset="/images/4063_grupo_web.jpg 500w, /images/4063_grupo_web-300x198.jpg 300w" sizes="auto, (max-width: 500px) 100vw, 500px" /><figcaption>The 2008 Crew</figcaption></figure></div>
 
 
 
@@ -244,7 +260,7 @@ a:visited {
 
 
 
-<div class="wp-block-image"><figure class="aligncenter size-large"><img loading="lazy" decoding="async" width="500" height="348" src="/wp-content/uploads/2020/09/malata_2007_team02.jpg" alt="" class="wp-image-122" srcset="/wp-content/uploads/2020/09/malata_2007_team02.jpg 500w, /wp-content/uploads/2020/09/malata_2007_team02-300x209.jpg 300w" sizes="auto, (max-width: 500px) 100vw, 500px" /><figcaption>The 2007 Crew</figcaption></figure></div>
+<div class="wp-block-image"><figure class="aligncenter size-large"><img loading="lazy" decoding="async" width="500" height="348" src="/images/malata_2007_team02.jpg" alt="" class="wp-image-122" srcset="/images/malata_2007_team02.jpg 500w, /images/malata_2007_team02-300x209.jpg 300w" sizes="auto, (max-width: 500px) 100vw, 500px" /><figcaption>The 2007 Crew</figcaption></figure></div>
 
 
 
@@ -252,7 +268,7 @@ a:visited {
 
 
 
-<div class="wp-block-image"><figure class="aligncenter size-large"><img loading="lazy" decoding="async" width="672" height="182" src="/wp-content/uploads/2020/09/pano_82_83_84_web.jpg" alt="" class="wp-image-124" srcset="/wp-content/uploads/2020/09/pano_82_83_84_web.jpg 672w, /wp-content/uploads/2020/09/pano_82_83_84_web-300x81.jpg 300w" sizes="auto, (max-width: 672px) 100vw, 672px" /><figcaption>Panorama of Malata</figcaption></figure></div>
+<div class="wp-block-image"><figure class="aligncenter size-large"><img loading="lazy" decoding="async" width="672" height="182" src="/images/pano_82_83_84_web.jpg" alt="" class="wp-image-124" srcset="/images/pano_82_83_84_web.jpg 672w, /images/pano_82_83_84_web-300x81.jpg 300w" sizes="auto, (max-width: 672px) 100vw, 672px" /><figcaption>Panorama of Malata</figcaption></figure></div>
 
 
 
@@ -260,11 +276,11 @@ a:visited {
 
 
 
-<div class="wp-block-image"><figure class="aligncenter size-large"><img loading="lazy" decoding="async" width="500" height="333" src="/wp-content/uploads/2020/09/group_photo.jpg" alt="" class="wp-image-120" srcset="/wp-content/uploads/2020/09/group_photo.jpg 500w, /wp-content/uploads/2020/09/group_photo-300x200.jpg 300w" sizes="auto, (max-width: 500px) 100vw, 500px" /><figcaption>The 2006 Crew</figcaption></figure></div>
+<div class="wp-block-image"><figure class="aligncenter size-large"><img loading="lazy" decoding="async" width="500" height="333" src="/images/group_photo.jpg" alt="" class="wp-image-120" srcset="/images/group_photo.jpg 500w, /images/group_photo-300x200.jpg 300w" sizes="auto, (max-width: 500px) 100vw, 500px" /><figcaption>The 2006 Crew</figcaption></figure></div>
 
 
 
-<div class="wp-block-image"><figure class="aligncenter size-large"><img loading="lazy" decoding="async" width="500" height="333" src="/wp-content/uploads/2020/09/img_0950_1_1.jpg" alt="" class="wp-image-121" srcset="/wp-content/uploads/2020/09/img_0950_1_1.jpg 500w, /wp-content/uploads/2020/09/img_0950_1_1-300x200.jpg 300w" sizes="auto, (max-width: 500px) 100vw, 500px" /><figcaption>The Malata Chapel</figcaption></figure></div>
+<div class="wp-block-image"><figure class="aligncenter size-large"><img loading="lazy" decoding="async" width="500" height="333" src="/images/img_0950_1_1.jpg" alt="" class="wp-image-121" srcset="/images/img_0950_1_1.jpg 500w, /images/img_0950_1_1-300x200.jpg 300w" sizes="auto, (max-width: 500px) 100vw, 500px" /><figcaption>The Malata Chapel</figcaption></figure></div>
 
 
 
@@ -272,7 +288,7 @@ a:visited {
 
 
 
-<div class="wp-block-image"><figure class="aligncenter size-large"><img loading="lazy" decoding="async" width="500" height="333" src="/wp-content/uploads/2020/09/2006_08_03_0855_1_1.jpg" alt="" class="wp-image-118" srcset="/wp-content/uploads/2020/09/2006_08_03_0855_1_1.jpg 500w, /wp-content/uploads/2020/09/2006_08_03_0855_1_1-300x200.jpg 300w" sizes="auto, (max-width: 500px) 100vw, 500px" /></figure></div>
+<div class="wp-block-image"><figure class="aligncenter size-large"><img loading="lazy" decoding="async" width="500" height="333" src="/images/2006_08_03_0855_1_1.jpg" alt="" class="wp-image-118" srcset="/images/2006_08_03_0855_1_1.jpg 500w, /images/2006_08_03_0855_1_1-300x200.jpg 300w" sizes="auto, (max-width: 500px) 100vw, 500px" /></figure></div>
 
 
 
